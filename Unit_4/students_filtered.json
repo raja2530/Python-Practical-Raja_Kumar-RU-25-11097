@@ -1,0 +1,51 @@
+[
+    {
+        "ID": 1,
+        "Name": "Aarav Sharma",
+        "Branch": "CSE",
+        "Score": 88.0,
+        "Status": "Pass"
+    },
+    {
+        "ID": 2,
+        "Name": "Diya Patel",
+        "Branch": "ECE",
+        "Score": 76.0,
+        "Status": "Pass"
+    },
+    {
+        "ID": 4,
+        "Name": "Meera Nair",
+        "Branch": "ME",
+        "Score": 91.0,
+        "Status": "Pass"
+    },
+    {
+        "ID": 7,
+        "Name": "Vikram Joshi",
+        "Branch": "ME",
+        "Score": 72.0,
+        "Status": "Pass"
+    },
+    {
+        "ID": 8,
+        "Name": "Ananya Das",
+        "Branch": "CE",
+        "Score": 83.0,
+        "Status": "Pass"
+    },
+    {
+        "ID": 10,
+        "Name": "Pooja Mishra",
+        "Branch": "ECE",
+        "Score": 95.0,
+        "Status": "Pass"
+    },
+    {
+        "ID": 12,
+        "Name": "Kavya Iyer",
+        "Branch": "CSE",
+        "Score": 79.0,
+        "Status": "Pass"
+    }
+]
